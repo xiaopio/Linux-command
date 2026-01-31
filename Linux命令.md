@@ -458,3 +458,20 @@ chown [-R] [用户] [:] [用户组] 文件或文件夹
 - chown :root hello.txt，将hello.txt所属用户组修改为root
 - chown root:team hello.txt，将hello.txt所属用户修改为root，用户组修改为team
 - chown -R root test，将文件夹test的所属用户修改为root并对文件夹内全部内容应用同样的规则
+
+### 快捷键
+
+| 快捷键      | 说明                         |
+| ----------- | ---------------------------- |
+| `Ctrl + C`  | 强制停止                     |
+| `Ctrl + D`  | 退出或登出                   |
+| `history`   | 查看历史输入命令             |
+| `!命令前缀` | 自动执行上一次匹配前缀的命令 |
+| `Ctrl + R`  | 输入内容匹配历史命令         |
+| `Ctrl + A`  | 跳到命令开头                 |
+| `Ctrl + E`  | 跳到命令结尾                 |
+| `Ctrl + ←`  | 向左跳一个单词               |
+| `Ctrl + →`  | 向右跳一个单词               |
+| `Ctrl + L`  | 清空终端内容                 |
+| `clear`     | 清空终端内容                 |
+
