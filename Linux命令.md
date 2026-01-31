@@ -475,3 +475,48 @@ chown [-R] [用户] [:] [用户组] 文件或文件夹
 | `Ctrl + L`  | 清空终端内容                 |
 | `clear`     | 清空终端内容                 |
 
+# 软件安装
+
+### yum
+
+CentOS使用
+
+yum：RPM包软件管理器，用于自动化安装配置Linux软件，ing可以自动解决依赖问题。
+
+```shell
+yum [-y] [install | remove | search] 软件名称
+ -y，自动确认，无需手动确认安装或卸载过程
+ install，安装
+ remove，卸载
+ search，搜索
+```
+
+### apt
+
+Ubuntu使用
+
+```shell
+apt  [-y] [install | remove | search] 软件名称
+```
+
+### systemctl
+
+可以控制软件（服务）的启动、停止、开机自启
+
+能够被systemctl管理的软件，一般也称之为：服务
+
+```shell
+systemctl start | stop | status | enable | disable 服务名
+	start，启动
+	stop，关闭
+	status，查看状态
+	enable，开启开机自启
+	disable，关闭开机自启
+```
+
+系统内置的服务比较多，比如：
+
+- NetworkManager，主网络服务
+- network，副网络服务
+- firewalld，防火墙服务
+- sshd，ssh服务
